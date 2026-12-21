@@ -1,0 +1,256 @@
+/* ============================================
+   Vishwa M Portfolio - Unique 2026 Modern CSS
+   ============================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #07070b;
+    color: #f4f4f5;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Subtle Developer Grid Pattern + Aurora Glow */
+.glow-bg {
+    background-color: #07070b;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        radial-gradient(circle at 12% 18%, rgba(99, 102, 241, 0.22), transparent 38%),
+        radial-gradient(circle at 88% 25%, rgba(16, 185, 129, 0.18), transparent 38%),
+        radial-gradient(circle at 50% 85%, rgba(139, 92, 246, 0.12), transparent 45%);
+    background-size: 48px 48px, 48px 48px, 100% 100%, 100% 100%, 100% 100%;
+    background-attachment: fixed;
+    animation: auroraShift 14s ease-in-out infinite alternate;
+}
+
+@keyframes auroraShift {
+    0% {
+        background-position: 0 0, 0 0, 0% 0%, 100% 0%, 50% 100%;
+    }
+    100% {
+        background-position: 24px 24px, 24px 24px, 8% 12%, 92% 15%, 55% 85%;
+    }
+}
+
+/* Premium Glassmorphism Cards with Smooth Hover Lift */
+.glass {
+    background: linear-gradient(145deg, rgba(24, 24, 32, 0.78), rgba(14, 14, 20, 0.65));
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.7);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.35s ease,
+                box-shadow 0.35s ease,
+                background 0.35s ease;
+}
+
+/* Cards inside main lift up on hover */
+main .glass:hover {
+    transform: translateY(-6px);
+    border-color: rgba(99, 102, 241, 0.5);
+    box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.22),
+                0 0 0 1px rgba(16, 185, 129, 0.15);
+}
+
+/* Floating Pill Navbar Polish */
+header nav.glass {
+    background: rgba(12, 12, 18, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55),
+                0 0 20px rgba(99, 102, 241, 0.12);
+}
+
+/* Smooth Fade-Up Entrance Animation */
+main section,
+main footer {
+    animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+main section:nth-child(2) { animation-delay: 0.1s; }
+main section:nth-child(3) { animation-delay: 0.2s; }
+main section:nth-child(4) { animation-delay: 0.3s; }
+main footer { animation-delay: 0.4s; }
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Subtle Glow on Skill & Tech Badges */
+#skills span:hover,
+#projects article .border-t span:hover {
+    background-color: rgba(99, 102, 241, 0.25);
+    border-color: rgba(99, 102, 241, 0.6);
+    color: #ffffff;
+    transform: translateY(-2px);
+    transition: all 0.2s ease;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #07070b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6366f1, #10b981);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #818cf8, #34d399);
+}
+
+/* Text Selection Color */
+::selection {
+    background: rgba(99, 102, 241, 0.45);
+    color: #ffffff;
+}
+
+/* ============================================
+   Light Mode Overrides
+   ============================================ */
+body.light-mode,
+body.light-mode.glow-bg {
+    background-color: #f4f6fb !important;
+    background-image:
+        linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+        radial-gradient(circle at 12% 18%, rgba(99, 102, 241, 0.14), transparent 38%),
+        radial-gradient(circle at 88% 25%, rgba(16, 185, 129, 0.12), transparent 38%),
+        radial-gradient(circle at 50% 85%, rgba(139, 92, 246, 0.08), transparent 45%) !important;
+    color: #0f172a !important;
+}
+
+body.light-mode header nav.glass {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-color: rgba(15, 23, 42, 0.1) !important;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08) !important;
+}
+
+body.light-mode .glass {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(248, 250, 252, 0.85)) !important;
+    border-color: rgba(15, 23, 42, 0.08) !important;
+    box-shadow: 0 10px 30px -15px rgba(15, 23, 42, 0.12) !important;
+}
+
+body.light-mode main .glass:hover {
+    border-color: rgba(99, 102, 241, 0.45) !important;
+    box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.18) !important;
+}
+
+body.light-mode .text-white {
+    color: #0f172a !important;
+}
+
+body.light-mode .text-zinc-200 {
+    color: #1e293b !important;
+}
+
+body.light-mode .text-zinc-300 {
+    color: #334155 !important;
+}
+
+body.light-mode .text-zinc-400 {
+    color: #475569 !important;
+}
+
+body.light-mode .text-zinc-500 {
+    color: #64748b !important;
+}
+
+body.light-mode .bg-zinc-900\/80,
+body.light-mode .bg-zinc-900\/70,
+body.light-mode .bg-zinc-800\/80,
+body.light-mode .bg-zinc-800\/60 {
+    background-color: #e2e8f0 !important;
+    color: #1e293b !important;
+}
+
+body.light-mode .border-zinc-800,
+body.light-mode .border-zinc-800\/80,
+body.light-mode .border-zinc-700,
+body.light-mode .border-zinc-700\/70,
+body.light-mode .border-zinc-700\/50 {
+    border-color: #cbd5e1 !important;
+}
+
+body.light-mode input,
+body.light-mode textarea {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+
+body.light-mode .bg-indigo-600,
+body.light-mode button.bg-gradient-to-r,
+body.light-mode .bg-indigo-600 svg,
+body.light-mode button.bg-gradient-to-r svg {
+    color: #ffffff !important;
+}
+
+body.light-mode .bg-clip-text.text-transparent {
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+body.light-mode #theme-toggle {
+    color: #0f172a !important;
+}
+
+body.light-mode #theme-toggle:hover {
+    color: #4f46e5 !important;
+}
+
+/* Light Mode - Fix faded labels & tech stack badges */
+body.light-mode .text-indigo-300 {
+    color: #3730a3 !important;
+}
+
+body.light-mode .text-indigo-400 {
+    color: #4f46e5 !important;
+}
+
+body.light-mode .text-emerald-400 {
+    color: #059669 !important;
+}
+
+body.light-mode #projects article .border-t span {
+    background-color: #e0e7ff !important;
+    border-color: #a5b4fc !important;
+    color: #312e81 !important;
+    font-weight: 600 !important;
+}
+
+body.light-mode #projects article .border-t span:hover {
+    background-color: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+    color: #ffffff !important;
+}
+
+body.light-mode #skills span {
+    background-color: #e2e8f0 !important;
+    border-color: #cbd5e1 !important;
+    color: #1e293b !important;
+}
+
+body.light-mode #skills span:hover {
+    background-color: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+    color: #ffffff !important;
+}
