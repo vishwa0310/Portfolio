@@ -14,7 +14,7 @@ Profile.objects.create(
     location="Coimbatore, Tamil Nadu",
     phone="+91 6379456078",
     email="vishvam051@gmail.com",
-    focus="Django, FastAPI, React.js, REST APIs",
+    focus="Python,Django, FastAPI, React.js",
     summary=(
         "Motivated Python Full Stack Developer with strong knowledge of Python and "
         "backend development using Django, FastAPI, and REST APIs. Skilled in developing "
